@@ -1,0 +1,16 @@
+def distributingMoney(x,y,z,k) : 
+     M=x+y+z+k
+     n=M/3
+     
+     if M%3==0 and n>=x and n>=y and n>=z :
+          return(1)
+        
+     else:
+         return(0)
+
+
+
+
+# Driver program to run the case 
+x,y,z,k= map(int,input().split());
+print (int(distributingMoney(x,y,z,k)))
